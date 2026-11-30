@@ -1,0 +1,82 @@
+{
+  "ownerQQ": 0,
+  "allowAllWhenEmpty": false,
+  "sessionCwd": "C:\\path\\to\\qq-bridge\\qq-ws",
+  "sendDelayMs": 300,
+  "snowluma": {
+    "wsUrl": "ws://127.0.0.1:3001",
+    "accessToken": "REPLACE_WITH_YOUR_WS_TOKEN",
+    "httpUrl": "http://127.0.0.1:3000",
+    "launcherPath": "C:\\path\\to\\SnowLuma\\launcher.bat",
+    "homeDir": "C:\\path\\to\\SnowLuma",
+    "followDiscoveredEndpoint": false
+  },
+  "workspaceTitle": "qq用",
+  "allow": {
+    "private": [],
+    "groups": []
+  },
+  "deny": {
+    "private": [],
+    "groups": []
+  },
+  "dsh": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "baseUrl": "http://127.0.0.1:3080",
+    "authToken": "",
+    "authPrefix": "Bearer",
+    "authHeader": "authorization",
+    "reasoningEffort": "high",
+    "allowRemote": false
+  },
+  "role": {
+    "maxInjectChars": 6000
+  },
+  "agentPreset": "qq-chat-v2",
+  "consolePort": 3100,
+  "botPeers": [],
+  "botStreakMax": 10,
+  "questionTimeoutMs": 300000,
+  "webSearch": {
+    "provider": "auto",
+    "apiKey": ""
+  },
+  "socialV2": {
+    "wait": {
+      "minQuietAfterNewMs": 4000
+    },
+    "send": {
+      "maxSendPerMinute": 8,
+      "maxSendPerHour": 120
+    },
+    "proactive": {
+      "enabled": true,
+      "checkIntervalMinMs": 3600000,
+      "checkIntervalMaxMs": 7200000,
+      "idleThresholdMs": 1800000,
+      "probability": 0.1
+    },
+    "wake": {
+      "defaultMode": "diving",
+      "preSleepWaitEnabled": true,
+      "preSleepWaitMs": 300000,
+      "recommendedDefaultInfinite": true,
+      "sleepMinMs": 60000,
+      "recommendedSleepMinMs": 300000,
+      "recommendedSleepMaxMs": 7200000,
+      "recommendedProbability": 0.03,
+      "recommendedAtMention": true,
+      "recommendedNameMention": true
+    },
+    "context": {
+      "recentLimit": 40,
+      "unreadLimit": 30,
+      "contextWindow": 12,
+      "inlineWakeMessages": true,
+      "wakeMessageLimit": 8,
+      "wakeRecentLimit": 3,
+      "wakeMaxChars": 2000
+    }
+  }
+}

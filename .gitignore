@@ -1,0 +1,16 @@
+# 本地真实配置与运行状态，绝不提交
+config.json
+state/
+account-*.json
+*.log
+*.bak
+*.bak-*
+
+# 个人角色卡：模板可以传，填好的不行
+roles/*
+!roles/README.md
+!roles/角色卡模板.md
+
+# 依赖与产物
+node_modules/
+dist/
