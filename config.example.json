@@ -5,10 +5,10 @@
   "sendDelayMs": 300,
   "snowluma": {
     "wsUrl": "ws://127.0.0.1:3001",
-    "accessToken": "REPLACE_WITH_YOUR_WS_TOKEN",
+    "accessToken": "REPLACE_WITH_YOUR_ONEBOT_TOKEN",
     "httpUrl": "http://127.0.0.1:3000",
-    "launcherPath": "C:\\path\\to\\SnowLuma\\launcher.bat",
-    "homeDir": "C:\\path\\to\\SnowLuma",
+    "launcherPath": "C:\\path\\to\\NapCat\\launcher-user.bat",
+    "homeDir": "C:\\path\\to\\NapCat",
     "followDiscoveredEndpoint": false
   },
   "workspaceTitle": "qq用",
